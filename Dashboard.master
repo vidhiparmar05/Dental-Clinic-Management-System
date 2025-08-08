@@ -1,0 +1,157 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Dashboard.master.cs" Inherits="Dashboard" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .style1
+        {
+            width: 100%;
+            height: 521px;
+        }
+        .style2
+        {
+            width: 270px;
+            height: 868px;
+        }
+        .style3
+        {
+            height: 868px;
+        }
+          .aa
+        {
+           display:block;
+      
+           color:#336699;
+           font-size:18px;
+           font-weight:bold;
+          
+           background-color:#CCFFFF;
+            height: 20px;
+        }
+        .aa:hover
+        {
+          
+            background-color:White;
+            color:#FF69B4;
+        }
+        .style4
+        {
+            width: 93%;
+            height: 819px;
+             width: 271px;
+  position: fixed;
+  z-index: 1;
+  top: 10px;
+  left: 10px;
+  
+  overflow-x: hidden;
+  padding: 8px 0;
+        }
+        .style5
+        {
+            height: 75px;
+            width: 326px;
+        }
+        .style6
+        {
+            width: 326px;
+            height: 175px;
+        }
+        .style10
+        {}
+        .style33
+        {
+            width: 326px;
+            height: 19px;
+        }
+        .style34
+        {
+            width: 326px;
+            height: 23px;
+        }
+        </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+       
+        
+            <table class="style1">
+                <tr>
+                    <td bgcolor="#336699" class="style2">
+                        <table class="style4">
+                            <tr>
+                                <td class="style5">
+                                <asp:Image ID="Image2" runat="server" AlternateText="logo" CssClass="style10" 
+                                Height="73px" ImageUrl="~/PatientPages/img my web/logo.jpg" Width="264px" /></td>
+                            </tr>
+                            <tr>
+                                <td class="style34">
+                                   <center> <a href="AdminHome.aspx" class="aa">Dashboard</a>&nbsp;</center> </td>
+                            </tr>
+                            <tr>
+                                <td class="style33">
+                                  <center>  <a href="ManageDate.aspx" class="aa">Manage Dates</a> &nbsp;</center> </td>
+                            </tr>
+                            <tr>
+                                <td class="style33">
+                                  <center> <a href="ManageSlots.aspx" class="aa">Manage Slots</a> &nbsp;</center></td>
+                            </tr>
+                            <tr>
+                                <td class="style33">
+                                  <center> <a href="ManagePatient'sServices.aspx" class="aa">Manage Patient's Services</a> &nbsp;</center></td>
+                            </tr>
+                            <tr>
+                                <td class="style33">
+                                    <center><a href="CancelAppointment.aspx" class="aa">View Appointments</a>&nbsp;</center></td>
+                            </tr>
+                            <tr>
+                                <td class="style33">
+                                  <center>  <a href="ServicesMaster.aspx" class="aa">Manages Services</a>&nbsp;</center></td>
+                            </tr>
+                            <tr>
+                                <td class="style33">
+                                   <center> <a href="GalleryMaster.aspx" class="aa">Manages Gallery</a>&nbsp;</center></td>
+                            </tr>
+                             <tr>
+                                <td class="style33">
+                                    <center><a href="UserProfile.aspx" class="aa">Profile</a>&nbsp;</center></td>
+                            </tr>
+                             <tr>
+                                <td class="style33">
+                                  <center>  <a href="ViewPatientsProfile.aspx" class="aa">Patient's Profile Details</a>&nbsp;</center></td>
+                            </tr>
+                             <tr>
+                                <td class="style33">
+                                  <center>  <a href="Reports.aspx" class="aa">Reports</a>&nbsp;</center></td>
+                            </tr>
+                             <tr>
+                                <td class="style33">
+                                <center>  <a href="../VisitorPages/Home.aspx" class="aa">LogOut</a></center>
+
+                                 </td>
+                                  
+                            </tr>
+                            <tr>
+                                <td class="style6">
+                                    </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td bgcolor="#CCFFFF" class="style3">
+                        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+                        </asp:ContentPlaceHolder>
+          &nbsp;</td>
+                </tr>
+            </table>
+          
+    </form>
+
+</body>
+</html>
